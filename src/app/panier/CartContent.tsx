@@ -100,11 +100,8 @@ export default function CartContent() {
             {items.map((item) => (
               <div
                 key={`${item.id}-${item.size}`}
+                className="cart-item-row"
                 style={{
-                  display: "grid",
-                  gridTemplateColumns: "2fr 1fr 1fr 1fr auto",
-                  gap: "16px",
-                  alignItems: "center",
                   padding: "24px 0",
                   borderBottom: "1px solid var(--wm-line)",
                 }}

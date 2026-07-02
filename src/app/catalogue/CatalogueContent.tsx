@@ -46,11 +46,9 @@ export default function CatalogueContent() {
 
       {/* Filters */}
       <div
+        className="filter-scroll"
         style={{
-          display: "flex",
-          gap: "10px",
           justifyContent: "center",
-          flexWrap: "wrap",
           marginBottom: "44px",
         }}
       >

@@ -177,14 +177,11 @@ export default function CheckoutContent() {
       </div>
 
       <div
+        className="checkout-layout"
         style={{
-          display: "grid",
-          gridTemplateColumns: "1.3fr 1fr",
-          gap: "clamp(30px, 5vw, 60px)",
           maxWidth: "1200px",
           alignItems: "start",
         }}
-        className="checkout-layout"
       >
         {/* Form */}
         <form onSubmit={handleSubmit} style={{ display: "flex", flexDirection: "column", gap: "28px" }}>
@@ -218,7 +215,7 @@ export default function CheckoutContent() {
               </div>
             </div>
 
-            <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "16px" }}>
+            <div className="form-grid-2">
               <div>
                 <label style={labelStyle}>Prénom *</label>
                 <input
@@ -307,7 +304,7 @@ export default function CheckoutContent() {
                   style={inputStyle}
                 />
               </div>
-              <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "16px" }}>
+              <div className="form-grid-2">
                 <div>
                   <label style={labelStyle}>Ville *</label>
                   <input
@@ -460,7 +457,7 @@ export default function CheckoutContent() {
               </div>
             </div>
 
-            <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "12px" }}>
+            <div className="form-grid-2">
               {PAYMENT_METHODS.map((method) => (
                 <label
                   key={method.id}
@@ -737,13 +734,6 @@ export default function CheckoutContent() {
         </div>
       </div>
 
-      <style jsx>{`
-        @media (max-width: 900px) {
-          .checkout-layout {
-            grid-template-columns: 1fr !important;
-          }
-        }
-      `}</style>
     </section>
   );
 }

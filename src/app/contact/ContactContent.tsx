@@ -71,14 +71,11 @@ ${formData.message}`;
       </div>
 
       <div
+        className="contact-grid"
         style={{
-          display: "grid",
-          gridTemplateColumns: "1fr 1.2fr",
-          gap: "clamp(40px, 6vw, 80px)",
           maxWidth: "1100px",
           margin: "0 auto",
         }}
-        className="contact-grid"
       >
         {/* Contact Info */}
         <div>
@@ -325,7 +322,7 @@ ${formData.message}`;
             </div>
 
             {/* Email & Phone */}
-            <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "16px" }}>
+            <div className="form-grid-2">
               <div>
                 <label
                   style={{
@@ -489,13 +486,6 @@ ${formData.message}`;
         </div>
       </div>
 
-      <style jsx>{`
-        @media (max-width: 900px) {
-          .contact-grid {
-            grid-template-columns: 1fr !important;
-          }
-        }
-      `}</style>
     </section>
   );
 }

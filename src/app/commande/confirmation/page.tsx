@@ -135,10 +135,8 @@ function ConfirmationContent() {
 
         {/* Steps */}
         <div
+          className="steps-grid"
           style={{
-            display: "grid",
-            gridTemplateColumns: "repeat(3, 1fr)",
-            gap: "16px",
             marginBottom: "32px",
             animation: "wmUp 0.6s ease 0.4s both",
           }}

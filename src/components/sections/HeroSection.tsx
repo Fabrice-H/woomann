@@ -134,12 +134,9 @@ export function HeroSection() {
 
         {/* Stats - Now in normal flow */}
         <div
-          className="animate-wm-up"
+          className="animate-wm-up hero-stats"
           style={{
             animationDelay: "0.36s",
-            display: "flex",
-            gap: "40px",
-            alignItems: "baseline",
             marginTop: "50px",
             paddingTop: "30px",
             borderTop: "1px solid var(--wm-line)",
@@ -219,10 +216,12 @@ export function HeroSection() {
 
       {/* Right Image */}
       <div
+        className="hero-image"
         style={{
           position: "relative",
           overflow: "hidden",
           background: "var(--wm-paper2)",
+          minHeight: "50vh",
         }}
       >
         <Image
